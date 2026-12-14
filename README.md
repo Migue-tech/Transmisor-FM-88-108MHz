@@ -1,6 +1,6 @@
 # Transmisor FM para la banda comercial 88–108 MHz
 
-Proyecto de la asignatura Electrónica de RF (Ingeniería Electrónica, Universidad del Quindío, 7.º semestre, 2025). Equipo de 3 personas; yo lideré el proyecto. Nota: 4,5 / 5,0.
+Proyecto de la asignatura Electrónica de RF (Ingeniería Electrónica, Universidad del Quindío, 7.º semestre, 2025). 
 
 ## Diseño
 
